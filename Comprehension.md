@@ -1,7 +1,7 @@
 
 | Comprehension |
 | - |
-| <br><img align="center" img src='https://i.imgur.com/WQDT54L.png' width='200'><br> |
+| <img align="center" img src='https://i.imgur.com/WQDT54L.png' width='200'><br> |
 | Particle &emsp;&emsp;&emsp; `#B5E472` (light lime) |
 | Type &emsp;&emsp;&emsp;&emsp; Positive |
 

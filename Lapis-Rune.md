@@ -1,6 +1,6 @@
 | Lapis Rune |
 | - |
-| <img align="center" img src='https://i.imgur.com/lleg1w0.png' width='200'><br> |
+| <img align="center" img src='https://i.imgur.com/lleg1w0.png' width='200'> |
 | Renewable &emsp;&emsp;&emsp;&emsp;&emsp; Yes |
 | Stackable &emsp;&emsp;&emsp;&emsp;&emsp; &nbsp; Yes (64) |
 

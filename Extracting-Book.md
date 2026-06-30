@@ -1,6 +1,6 @@
 | Extracting Book |
 | - |
-| <br><img align="center" img src='https://i.imgur.com/XQ0bPys.png' width='200'><br> |
+| <img align="center" img src='https://i.imgur.com/XQ0bPys.png' width='200'><br> |
 | Renewable &emsp;&emsp;&emsp;&emsp;&emsp; No |
 | Stackable &emsp;&emsp;&emsp;&emsp;&emsp; &nbsp; Yes (64) |
 

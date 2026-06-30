@@ -1,7 +1,7 @@
 
 | Chiseled Bookshelf                                                               |
 | -------------------------------------------------------------------------------- |
-| <br><img align="center" img src='https://i.imgur.com/qeEtlcG.gif' width='200'><br> |
+| <img align="center" img src='https://i.imgur.com/qeEtlcG.gif' width='200'><br> |
 | Renewable &emsp;&emsp;&emsp;&emsp;&emsp; Yes |
 | Stackable &emsp;&emsp;&emsp;&emsp;&emsp; &nbsp; Yes (64) |
 | Tool &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; &nbsp;&nbsp; Axe |

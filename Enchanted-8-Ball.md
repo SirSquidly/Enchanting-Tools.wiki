@@ -1,6 +1,6 @@
 | Enchanted 8 Ball |
 | --------------------------------------------------------------------------------------------------------------- |
-| <br><img align="center" img src='https://i.imgur.com/zEPRzTz.png' width='200'><br>                                        |
+| <img align="center" img src='https://i.imgur.com/zEPRzTz.png' width='200'><br>                                        |
 | Rarity Tier &emsp;&emsp;&emsp;&emsp;&emsp; Common (unenchanted)<br> &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; &nbsp;&nbsp; Uncommon (enchanted) |
 | Renewable &emsp;&emsp;&emsp;&emsp;&emsp; No |
 | Stackable &emsp;&emsp;&emsp;&emsp;&emsp; &nbsp; No |

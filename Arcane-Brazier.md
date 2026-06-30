@@ -1,7 +1,7 @@
 
 | Arcane Brazier |
 | - |
-| <br><img align="center" img src='https://i.imgur.com/euUVMTI.gif' width='200'><br> |
+| <img align="center" img src='https://i.imgur.com/euUVMTI.gif' width='200'><br> |
 | Renewable &emsp;&emsp;&emsp;&emsp;&emsp; No |
 | Stackable &emsp;&emsp;&emsp;&emsp;&emsp; &nbsp; Yes (64) |
 | Tool &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; &nbsp;&nbsp; Pickaxe |

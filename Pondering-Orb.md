@@ -1,7 +1,7 @@
 
 | Pondering Orb |
 | - |
-| <img align="center" img src='https://i.imgur.com/JI6eIxr.png' width='200'><br> |
+| <img align="center" img src='https://i.imgur.com/JI6eIxr.png' width='200'> |
 | Renewable &emsp;&emsp;&emsp;&emsp;&emsp; No |
 | Stackable &emsp;&emsp;&emsp;&emsp;&emsp; &nbsp; Yes (64) |
 | Tool &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; &nbsp;&nbsp; Pickaxe |
